@@ -19,3 +19,9 @@ Welcome to the test_nightmare wiki!
 `npm install mysql`回车等待安装mysql........
 
 ### 3、安装nightmare
+`npm install nightmare`
+
+如果速度慢得情况下使用镜像
+`npm —registry https://registry.npm.taobao.org install nightmare`
+
+安装jquery和cron
