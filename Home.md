@@ -25,3 +25,7 @@ Welcome to the test_nightmare wiki!
 `npm —registry https://registry.npm.taobao.org install nightmare`
 
 安装jquery和cron
+
+`npm install jquery`
+
+`npm install cron`
