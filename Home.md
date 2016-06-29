@@ -12,8 +12,10 @@ Welcome to the test_nightmare wiki!
 
 **现在开始安装相关环境**
 
-`npm install express` 回车等待安装express........
+`npm install express` /`npm install express -g`回车等待安装express........ -g全局
 
 `npm install jade` 回车等待安装jade.......
 
 `npm install mysql`回车等待安装mysql........
+
+### 3、安装nightmare
